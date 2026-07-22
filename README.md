@@ -186,3 +186,6 @@ Backend Developer
 # 📄 License
 
 This project is created for educational purposes.
+
+## Project Status
+Completed eCommerce Backend API
